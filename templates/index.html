@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Porównanie modeli MNIST</title>
+</head>
+<body>
+    <h1>Klasyfikacja cyfr (MNIST)</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <button type="submit">Sprawdź</button>
+    </form>
+
+    {% if result_simple is not none %}
+        <h2>Wyniki:</h2>
+        <p>Model prosty: {{ result_simple }}</p>
+        <p>Model CNN: {{ result_cnn }}</p>
+    {% endif %}
+</body>
+</html>
